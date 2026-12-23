@@ -1,0 +1,39 @@
+# dependencies
+node_modules
+
+# build output
+dist
+dist-ssr
+
+# vite cache & temp files
+.vite
+*.timestamp-*.mjs
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+*.local
+
+# editor / OS
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# công cụ chia sẻ html của editor
+.trae-html-share-packages
+
+# file nháp ở thư mục gốc (bản dùng thật nằm trong public/media)
+/*.jpg
+/*.mp4
+
+# thư mục nháp dùng khi phát triển
+/_preview
+/na_tulip_assets
+
+# bản nhạc gốc (bản dùng thật nằm trong public/media)
+/src/music.mp3
