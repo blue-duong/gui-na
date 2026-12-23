@@ -52,6 +52,9 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          # tự bật GitHub Pages (nguồn = GitHub Actions) nếu chưa được bật
+          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
